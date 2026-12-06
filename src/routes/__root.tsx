@@ -81,14 +81,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Ibrahim Ahmed — Donkey Racers Portfolio" },
+      { title: "Ibrahim Ahmed | Donkey Racers Portfolio" },
       { name: "description", content: "UCLA IEEE Donkey Racers: embedded Raspberry Pi software and hands-on car assembly." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Ibrahim Ahmed — Donkey Racers" },
+      { name: "author", content: "Ibrahim Ahmed" },
+      { property: "og:title", content: "Ibrahim Ahmed | Donkey Racers" },
       { property: "og:description", content: "UCLA IEEE Donkey Racers: embedded Raspberry Pi software and hands-on car assembly." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
@@ -97,7 +96,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: `${import.meta.env.BASE_URL}favicon.svg?v=1`, type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,

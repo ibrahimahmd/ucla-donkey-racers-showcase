@@ -1,14 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
-import video from "../assets/car_run.mp4.asset.json";
-import poster from "../assets/car_poster.jpg.asset.json";
 import { SystemSchematic } from "@/components/system-schematic";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Ibrahim Ahmed — UCLA IEEE Donkey Racers" },
+      { title: "Ibrahim Ahmed | UCLA IEEE Donkey Racers" },
       { name: "description", content: "Ibrahim Ahmed's Raspberry Pi camera capture, computer-vision object detection, and assembly work for UCLA IEEE Donkey Racers." },
-      { property: "og:title", content: "Ibrahim Ahmed — UCLA IEEE Donkey Racers" },
+      { property: "og:title", content: "Ibrahim Ahmed | UCLA IEEE Donkey Racers" },
       { property: "og:description", content: "Ibrahim Ahmed's Raspberry Pi camera capture, computer-vision object detection, and assembly work for UCLA IEEE Donkey Racers." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -53,7 +51,7 @@ function Index() {
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted-foreground">
               An autonomous RC race car built around a Raspberry Pi. I wrote embedded code for camera capture and
-              computer-vision object detection, and helped assemble the car—bringing perception software onto a real robotics platform.
+              computer-vision object detection, and helped assemble the car, bringing perception software onto a real robotics platform.
             </p>
             <div className="mt-8 flex flex-wrap gap-2 font-mono text-xs">
               {["Embedded software", "Computer vision", "Object detection", "Raspberry Pi", "Car assembly"].map((t) => (
@@ -64,7 +62,7 @@ function Index() {
           </div>
           <figure className="mx-auto w-full max-w-xs">
             <div className="overflow-hidden rounded-md border border-border bg-card shadow-2xl">
-              <video src={video.url} poster={poster.url} controls muted loop playsInline autoPlay className="aspect-[9/16] w-full object-cover" />
+              <video src={`${import.meta.env.BASE_URL}car_run.mp4`} poster={`${import.meta.env.BASE_URL}car_poster.jpg`} controls muted loop playsInline autoPlay className="aspect-[9/16] w-full object-cover" />
             </div>
             <figcaption className="mt-3 font-mono text-xs text-muted-foreground">
               <span className="text-signal">●</span> Live: the car's onboard camera streaming to the control dashboard
